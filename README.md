@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="OPENREVIEW_URL"><img src="https://img.shields.io/badge/ICLR-2027-blue" alt="ICLR 2027"></a>
+  <img src="https://img.shields.io/badge/ICLR-2027-blue" alt="ICLR 2027">
   <img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?logo=arxiv&logoColor=white" alt="arXiv">
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white" alt="Python 3.14">
