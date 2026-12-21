@@ -3,8 +3,9 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/ICLR-2027-blue" alt="ICLR 2027">
-  <img src="https://img.shields.io/badge/arXiv-coming%20soon-b31b1b?logo=arxiv&logoColor=white" alt="arXiv">
+  <a href="https://openreview.net/forum?id=IzG8PUZzVA"><img src="https://img.shields.io/badge/ICLR-2027-blue" alt="ICLR 2027"></a>
+  <a href="https://arxiv.org/abs/2612.29701"><img src="https://img.shields.io/badge/arXiv-2612.29701-b31b1b?logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://hesychyz.github.io/gbvi/"><img src="https://img.shields.io/badge/Project%20Page-online-f2a600" alt="Project page"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-green" alt="MIT License"></a>
   <img src="https://img.shields.io/badge/Python-3.14-3776AB?logo=python&logoColor=white" alt="Python 3.14">
   <img src="https://img.shields.io/badge/PyTorch-2.11-EE4C2C?logo=pytorch&logoColor=white" alt="PyTorch 2.11">
@@ -29,7 +30,17 @@
 
 ## Citation
 
-The BibTeX entry will be added once the arXiv version is public.
+If you find this work useful, please cite:
+
+```bibtex
+@inproceedings{zhang2027gbvi,
+  title     = {Semi-Implicit Belief Approximation with Learned Transport and Reweighting for {POMDPs}},
+  author    = {Zhang, Yunuo and Keplinger, Nathaniel S. and Zhang, Hongchao and Luo, Baiting and Mukhopadhyay, Ayan and Dubey, Abhishek},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://arxiv.org/abs/2612.29701}
+}
+```
 
 ## Contact
 
